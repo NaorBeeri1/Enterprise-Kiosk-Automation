@@ -1,0 +1,4 @@
+# Ignore local runtime state data and debug logs
+state.json
+state.json.bak
+ChromeTabCycle_debug_*.log
